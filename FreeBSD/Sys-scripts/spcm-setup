@@ -657,7 +657,7 @@ startup_scripts()
 enable_procfs()
 {
     line
-    auto-enable-procfs
+    auto-add-proc-mount
 }
 
 
