@@ -5,7 +5,7 @@ FreeBSD)
     : ${PORTSDIR:=/usr/ports}
     LOCALBASE=$(spcm-localbase)
 
-    auto-check-ports-branch
+    auto-sync-ports-branch
     save_cwd=$(pwd)
     cd $PORTSDIR
 
